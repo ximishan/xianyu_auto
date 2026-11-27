@@ -1,0 +1,28 @@
+# 可执行文件和 PyInstaller 运行依赖（体积很大，不入库）
+*.exe
+_internal/
+
+# 用户配置和日志
+config.ini
+*.log
+goofishAutoData/
+
+# 构建中间产物
+work/
+pyi_extract/
+pyi_pyz/
+build/
+dist/
+*.spec
+
+# Python 缓存和字节码
+__pycache__/
+*.py[cod]
+*.marshal
+*.pyz
+
+# 系统和编辑器杂项
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
